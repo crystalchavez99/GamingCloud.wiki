@@ -3,10 +3,20 @@ GamingCloud is a SoundCloud clone that focuses on both the listeners and the art
 
 ***
 
-## Songs
+## Songs (full CRUD)
+* Logged in users can create a song.
+* Users can listen to a song.
+* Logged in users can edit and delete their own song.
 
-## Likes
 
-## Comments
+## Likes 
+* Logged in users can like a song.
+* Logged in users can remove their like from a song.
+
+## Comments (minumum Create,  [MAYBE EDIT], Read and Delete.)
+* Logged in users can create a comment on a song.
+* Logged in users can edit and delete their own comment .
+* All users can view comments on a song.
+
 
 ***
