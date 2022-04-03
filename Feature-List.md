@@ -4,6 +4,15 @@ GamingCloud is a SoundCloud clone that focuses on both the listeners and the art
 ***
 ## Features
 
+### New account creation, log in, log out, and guest/demo login
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in.
+* Logged in users are directed to their profile page.
+* Logged out users are directed to the home page.
+
+### Hosting On Heroku
+
 ### Songs (full CRUD)
 * Logged in users can create a song.
 * Users can listen to a song.
@@ -24,3 +33,6 @@ GamingCloud is a SoundCloud clone that focuses on both the listeners and the art
 ## Bonus
 ### User Pages
 * Users are directed to their or other users profile page.
+
+***
+### Producton README
