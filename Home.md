@@ -1,4 +1,5 @@
-Welcome to the GamingCloud wiki!
+Welcome to the GamingCloud wiki! There's list of links that directs the contained info for the GamingCloud site, click on the link to access.
+***
 ## [Feature List](https://github.com/crystalchavez99/GamingCloud/wiki/Feature-List)
 List of features needed for the MVP.
 
