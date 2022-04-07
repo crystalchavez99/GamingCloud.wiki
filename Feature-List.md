@@ -35,4 +35,10 @@ GamingCloud is a SoundCloud clone that focuses on both the listeners and the art
 * Users are directed to their or other users profile page.
 
 ***
-### Producton README
+## Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the developer's technical abilities
